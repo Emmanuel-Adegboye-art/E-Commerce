@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+   
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Style.css">
+    <script src="Javascript/Script.js"></script>
+</head>
+<body >
+     <section id="header">
+        <a href="Home.html"> <img src="Images/logo.png" class="logo"></a>
+        <nav class="logoNav">
+            <ul id="mainNav">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+                <li><a href="Blog.html">Blog</a></li>
+                <li><a href="Shop.html" >Shop</a></li> 
+                <li><a href="Cart.html" class="active"><i class="fa-solid fa-bag-shopping"></i></a></li>
+            </ul>
+        </nav>
+         <div class="mobile-menu-toggle" id="mobileMenuToggle">
+        <i class="fas fa-bars"></i>
+    </div>
+    </section>
+
+    
+    <section id="hero3">
+      
+        <h2>#Cart</h2>
+       
+        <p>Add your coupon & SAVE up to 70%</p>
+       
+    </section> 
+    <section class="table1">
+        <table>
+          <thead>
+            <tr>
+              <th>REMOVE</th>
+              <th>IMAGE</th>
+              <th>PRODUCT</th>
+              <th>PRICE</th>
+              <th>QUANTITY</th>
+              <th>SUBTOTAL</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Dynamic content from Script.js will appear here -->
+          </tbody>
+          
+        </table>
+    </section>
+
+      <section  class="displayFlex2">
+    <div class="f2">
+      <p>Apply Coupon</p>
+      <form>
+        <input placeholder="Enter Your Coupon" type="text">
+        <button type="submit">Apply</button>
+      </form>
+    </div>
+
+    <div class="f1">
+        <p>Cart Total</p>
+      <table>
+     
+        <tbody>
+          <!-- Dynamic totals from Script.js -->
+        </tbody>
+        <tfoot>
+          <!-- Dynamic total from Script.js -->
+        </tfoot>
+        
+      </table> 
+      <button type="submit">Proceed to checkout</button>
+    </div>
+  </section>
+
+    <section id="footer">
+        <div class="hierachy">
+        
+        <div>
+        <img src="Images/logo.png">
+          <p><span class="thicker">Contact</span></p>
+          <p> <span class="thick"> Address :</span>1234 Street Name, City Name, United States </p>
+          <p><span class="thick">Phone :</span> +234 9241 9419 19</p>
+          <p><span class="thick">Hours :</span> 7:00am - 5:00pm, Monday - Friday</p>
+          <br>
+          <br>
+          <p><span class="thicker">Contact</span></p>
+          <div class="fLinks">
+          <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+        <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+        <i class="fa-brands fa-pinterest-p" aria-hidden="true"></i>
+        <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+          </div>
+          </div>
+          
+           <div>
+             <p><span class="thicker">Address</span></p>
+              <p> About Us </p>
+               <p> Delivery Information</p>
+                <p> Privacy Policy </p>
+                 <p> Terms & Condition </p>
+                  <p> Contact Us </p>
+          </div>
+        
+           <div>
+            <p><span class="thicker">My Account</span></p>
+        <p> SignIn  </p>
+        <p> View My Cart</p>
+        <p> My Whilist </p>
+        <p> Track My Order </p>
+        <p> Help </p>
+         ` </div>
+        
+           <div>
+            <p><span class="thicker">Install App</span></p>
+            <p> From App Store or Playstore </p>
+            <div class="Im">
+              <img src="Images/pay/app.jpg">
+              <img src="Images/pay/play.jpg">
+            </div>
+            <p> Secure Payment Gateway </p>
+            <img src="Images/pay/pay.png">
+          </div>
+        
+        </div>
+          
+           <p style="text-align: center;"> &copy; HemmTech Co-operation </p>
+        
+        </section>
+</body>
+</html>

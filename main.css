@@ -1,0 +1,68 @@
+.displayFlex2 {
+      display: flex;
+      width: 100%;
+    }
+    .f1{ 
+      border-radius: 2px;
+      border: solid 1px #7c8195;
+      width: 50%;
+     
+    }
+    .f2{ 
+      border-radius: 2px;
+      border: none;
+      width: 50%;
+      padding: 25px 35px;
+     
+    }
+     .f2 p {
+      font-size: 18px;
+     }
+    .f1 table {
+      width:95%;
+       table-layout: fixed;
+    border-collapse: collapse;
+    border-spacing: 10px;
+    white-space: nowrap ;
+    border: solid 1px #7c8195;
+  
+    text-align: left;
+    margin: 20px;
+    }
+    .f1 table td {
+    padding: 10px;
+     border: solid 1px #7c8195;
+     font-size: 13px;
+    
+}
+.f1  button {
+  margin:20px;
+  background-color: rgb(24, 156, 141);
+  border-color: rgb(24, 156, 141);
+  font-size: 15px;
+  height: 30px;
+  transition: 1s;
+}
+.f2  button {
+ 
+  background-color: rgb(24, 156, 141);
+  border-color: rgb(24, 156, 141);
+  font-size: 15px;
+  height: 30px;
+  transition: 1s;
+}
+.f2 form input[type="text"]{
+  height: 28px;
+  width: 60%;
+}
+.f1  button:hover{
+     background-color: rgb(25, 79, 73);
+}
+.f1  button:hover{
+     background-color: rgb(25, 79, 73);
+}
+.f1  p {
+  margin:20px;
+  font-size: 18px;
+}
+ 
